@@ -1,0 +1,17 @@
+runtime:
+  log_level: INFO
+  seed: 42
+  device: cpu
+
+model:
+  name: quenne-cortex-0
+  world_model: true
+  horizon: 16
+  temperature: 0.1
+
+safety:
+  profile: sim_default
+  override: true
+  max_force_n: 40.0
+  max_speed_mps: 0.5
+  human_proximity_m: 0.8
