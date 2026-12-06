@@ -18,3 +18,7 @@ QUENNE must not be used in weapons, coercive surveillance, or autonomous harm.
 ## Profiles
 
 Safety profiles live in `configs/safety.yaml`. Each profile sets max force, speed, and human proximity.
+
+## Reference implementation
+
+The reference safety-kernel implementation lives in **Safeway Guardian Robotics** — https://github.com/nickjaimes/SAFEWAY-GUARDIAN-ROBOTICS — whose `safeway` package (`SafetyKernel`, audit logging, verification battery) is the safety law the QUENNE body stack is built to obey. QUENNE's Guard profiles (`human_nearby`, `lab`) are harmonized with the kernel's policies value for value.
