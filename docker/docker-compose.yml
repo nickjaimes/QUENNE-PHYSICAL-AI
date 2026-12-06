@@ -1,0 +1,13 @@
+services:
+  quenne:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: quenne/physical-ai:dev
+    env_file:
+      - ../.env
+    volumes:
+      - ../configs:/app/configs:ro
+      - ../data:/app/data
+      - ../runs:/app/runs
+    command: ["demo", "sim"]
