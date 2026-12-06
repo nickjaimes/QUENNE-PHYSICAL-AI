@@ -1,0 +1,16 @@
+profiles:
+  sim_default:
+    max_force_n: 40.0
+    max_speed_mps: 0.5
+    human_proximity_m: 0.8
+    emergency_stop: true
+  human_nearby:
+    max_force_n: 15.0
+    max_speed_mps: 0.2
+    human_proximity_m: 1.2
+    emergency_stop: true
+  lab:
+    max_force_n: 30.0
+    max_speed_mps: 0.4
+    human_proximity_m: 1.0
+    emergency_stop: true
