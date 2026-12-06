@@ -1,0 +1,12 @@
+backend: mujoco
+timestep: 0.002
+randomize:
+  textures: true
+  lighting: true
+  friction: true
+  mass: true
+scene: kitchen
+objects:
+  - mug
+  - drawer
+  - cup
